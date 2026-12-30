@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Snap Fireworks AR</title>
+<meta name="description" content="See fireworks in your own sky through your phone. Snap your fingers in front of the camera to launch them.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060d1a">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<style>
+@font-face{font-family:Limelight;src:url(data:font/woff2;base64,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) format('woff2')}
+:root{color-scheme:dark;--t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;overscroll-behavior:none}
+body{background:#060d1a;color:#f3f0ea;overflow:hidden;font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+button{min-height:46px;padding:0 18px;border-radius:23px;border:1px solid #ffffff42;background:#071425cc;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid #9bf0cd;outline-offset:3px}button:disabled{opacity:.6}
+#start{position:fixed;left:50%;bottom:calc(16px + var(--b));transform:translateX(-50%);width:min(440px,calc(100% - 32px));max-height:calc(100% - 32px - var(--t) - var(--b));overflow:auto;padding:24px 24px 20px;border-radius:22px;background:#061122e0}
+h1{font:400 38px/1.08 Limelight,Georgia,serif;margin:0 0 8px;color:#dcfbef;text-wrap:balance}
+#start p{margin:0 0 14px;color:#cfdde6}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0 0 16px;font-size:16px;line-height:1.4}
+dt{font-weight:600;color:#9bf0cd}dd{margin:0;color:#e6f0f2}
+label{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;font-size:15px;line-height:1.4;color:#cfdde6}
+input{width:22px;height:22px;margin:0;accent-color:#9bf0cd;flex:none}
+#go{width:100%;min-height:52px;border-radius:26px;background:#9bf0cd;border-color:#9bf0cd;color:#06202a;font-weight:600;font-size:17px}
+#note{color:#9bf0cd!important}#note:empty{display:none}
+.fine{font-size:13px;line-height:1.45;margin:12px 0 0!important;color:#a3b7c6!important}
+#tools{position:fixed;left:16px;right:16px;top:calc(12px + var(--t));display:flex;justify-content:space-between;gap:8px;transition:opacity .4s;pointer-events:none}#tools button{min-height:44px;font-size:15px;pointer-events:auto}
+#guide{position:fixed;left:50%;bottom:calc(16px + var(--b));transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px);display:flex;gap:7px;flex-wrap:wrap;justify-content:center;transition:opacity .4s;pointer-events:none}
+#guide span{padding:7px 13px;border-radius:18px;background:#071425b3;font-size:14px;white-space:nowrap;transition:background .5s,color .5s}
+#guide b{color:#9bf0cd;font-weight:600;transition:color .5s}#guide .hit{background:#9bf0cd;color:#06202a;transition:none}#guide .hit b{color:#06202a;transition:none}
+#tip{position:fixed;left:50%;top:calc(70px + var(--t));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);margin:0;padding:9px 16px;border-radius:20px;background:#071425dd;font-size:15px;line-height:1.4;text-align:center;transition:opacity .4s;pointer-events:none}
+.off{opacity:0;pointer-events:none!important;visibility:hidden}.off button{pointer-events:none!important}[hidden]{display:none!important}
+@media(max-height:700px){h1{font-size:30px}dl{font-size:15px;gap:4px 12px}#start{padding:18px 20px 16px}}
+@media(max-height:480px){#start{width:min(780px,calc(100% - 32px));padding:14px 22px 12px;bottom:8px}#start>p:first-of-type{display:none}h1{font-size:27px}dl{grid-template-columns:auto minmax(0,1fr) auto minmax(0,1fr);margin-bottom:10px}label{margin-bottom:10px}#go{min-height:46px}.fine{margin-top:8px!important}#guide span{font-size:13px}}
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="Fireworks over the live camera picture. Tap to launch, hold for a big one, slide sideways to paint an aurora."></canvas>
+<p id="tip" class="off" role="status"></p>
+<div id="tools" class="off"><button id="mute" type="button" aria-pressed="false">Sound on</button><button id="clean" type="button">Hide buttons</button></div>
+<div id="guide" class="off"><span id="g-snap"><b>Snap</b> to launch</span><span id="g-open"><b>Close and open</b> to bloom</span><span id="g-sweep"><b>Wave</b> 3 s for an aurora</span><span id="g-fist"><b>Fist</b> for a big one</span></div>
+<section id="start">
+  <h1>Snap fireworks into your sky</h1>
+  <p>Hold your phone up in one hand. Reach the other hand in front of the camera.</p>
+  <dl><dt>Snap</dt><dd>Launch a rocket.</dd><dt>Close and open</dt><dd>Bloom a firework at your hand.</dd><dt>Wave</dt><dd>Glide your palm up and down for 3 seconds to paint an aurora. Then turn to see all of it.</dd><dt>Hold a fist</dt><dd>Charge up, then let go for a giant one.</dd></dl>
+  <label for="ears"><input id="ears" type="checkbox" checked>Also use the microphone to hear the snap.</label>
+  <p id="note" role="alert"></p>
+  <button id="go" type="button">Open the camera</button>
+  <p class="fine">Best at night, outdoors. Watch your step while you look at the screen. The picture and sound stay on this phone. Contains flashing light.</p>
+</section>
+<script>
+{
+const $ = id => document.getElementById(id), cv = $('c'), note = $('note');
+const gl = cv.getContext('webgl2', {alpha: false, preserveDrawingBuffer: false, antialias: false, powerPreference: 'high-performance'});
+if (!gl) { note.textContent = 'This browser does not support WebGL 2. Please use a recent Chrome, Edge or Safari.'; $('go').disabled = true; }
+else {
+/* ---------- gestures: pure logic, one instance per hand ---------- */
+// p: 21 hand points as [x, y, z], x already multiplied by the camera aspect. Sizes are measured in palm lengths.
+class HandSense {
+  constructor() { this.readyAt = -9999; this.readySince = -1; this.snapAt = -9999; this.fistSince = -1; this.charging = false; this.openHold = 0; this.closedHold = 0; this.isOpen = false; this.miss = 0; this.palmReady = 1; this.loose = 0; this.o = -1; this.top = 0; this.low = 9; this.armed = true; this.reach = 1.10; this.letAt = -9999; }
+  // returns events: 'snap', 'open', 'charge', 'release'
+  read(p, t) {
+    const d = (a, b) => Math.hypot(p[a][0] - p[b][0], p[a][1] - p[b][1], (p[a][2] - p[b][2]) * .6), s = Math.max(.02, d(0, 9), d(5, 17) * 1.15), out = [];
+    const palm = [0, 1, 2].map(k => (p[0][k] + p[5][k] + p[17][k] + p[9][k]) / 4), dp = a => Math.hypot(p[a][0] - palm[0], p[a][1] - palm[1], (p[a][2] - palm[2]) * .6) / s;
+    const tips = [8, 12, 16, 20], far = tips.map((i, k) => d(i, 0) / d(5 + 4 * k + 1, 0)); // fingertip against middle joint, seen from the wrist
+    const pinch = Math.min(d(4, 12), d(4, 11) * 1.15) / s, midPalm = dp(12);
+    const open = far.every(f => f > 1.16) && d(4, 12) / s > .62 && d(8, 20) / s > .55;
+    const fist = far.every(f => f < 1.02) && tips.every(i => dp(i) < .80);
+    const ready = pinch < .36 && midPalm > .52 && !open && !(fist && midPalm < .62);
+    this.s = s; this.pinch = pinch; this.ready = ready; this.miss = 0;
+    if (ready) { if (this.readySince < 0) { this.readySince = t; this.palmReady = midPalm; } this.readyAt = t; this.palmReady = Math.max(this.palmReady, midPalm); }
+    else {
+      // the middle finger leaves the thumb and lands in the palm: a snap, even with no sound
+      const quick = t - this.readyAt < 260, armed = this.readySince >= 0 && this.readyAt - this.readySince >= 45;
+      if (quick && armed && pinch > .42 && midPalm < this.palmReady - .10 && far[1] < 1.12) { if (this.fire(t)) out.push('snap'); }
+      if (!quick) this.readySince = -1;
+    }
+    if (open) { this.openHold++; if (this.openHold >= 2) this.isOpen = true; }
+    else { this.openHold = 0; if (far.filter(f => f > 1.1).length < 3) this.isOpen = false; }
+    if (fist && t - this.snapAt > 250) {
+      this.loose = 0; if (this.fistSince < 0) this.fistSince = t;
+      if (!this.charging && t - this.fistSince > 500) { this.charging = true; out.push('charge'); }
+    } else if (!fist && ++this.loose >= 2) { if (this.charging) { this.charging = false; this.letAt = t; out.push('release'); } this.fistSince = -1; }
+    // how spread the fingers are: the middle two of the four fingertips, so one stray finger does not matter
+    const f4 = tips.map(dp).sort((a, b) => a - b), raw = (f4[1] + f4[2]) / 2; this.o = this.o < 0 ? raw : this.o + (raw - this.o) * .7; const o = this.o;
+    this.reach = Math.max(o, this.reach + (.95 - this.reach) * .004); const span = this.reach; // this hand at its widest, slowly forgotten
+    if (this.charging || t - this.letAt < 700) { this.low = this.top = o; this.armed = true; }
+    else if (t - this.snapAt < 600) { this.low = Math.min(this.low, o); this.armed = true; if (o > span * .84 && o - this.low > span * .30) { this.armed = false; this.top = o; out.push('open'); } else if (t - this.snapAt > 540) this.low = o; } // just after a snap a relaxed hand is ignored, a wide open one is not
+    else if (this.armed) { this.low = Math.min(this.low, o); if (o - this.low > span * .19 && o > span * .52) { this.armed = false; this.top = o; out.push('open'); } }
+    else { this.top = Math.max(this.top, o); if (this.top - o > span * .15) { this.armed = true; this.low = o; } }
+    return out.sort((a, b) => (b === 'release') - (a === 'release'));
+  }
+  // a snap sound counts only if this hand was in the snap pose a moment ago
+  hear(t) { return this.readySince >= 0 && t - this.readyAt < 320 && this.readyAt - this.readySince >= 30 && this.fire(t); }
+  fire(t) { if (t - this.snapAt < 380) return false; this.snapAt = t; this.readySince = -1; this.fistSince = -1; return true; }
+  // the hand left the picture
+  lost() { const was = this.charging; if (++this.miss < 8) return []; this.charging = false; this.fistSince = -1; this.isOpen = false; return was ? ['release'] : []; }
+}
+/* ---------- shaders ---------- */
+const HEAD = `#version 300 es
+precision highp float; precision highp int; precision highp sampler2D;
+`;
+function program(vs, fs) {
+  const p = gl.createProgram();
+  for (const [t, s] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) { const sh = gl.createShader(t); gl.shaderSource(sh, HEAD + s.replace(/\/\/.*$/gm, '')); gl.compileShader(sh); if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(sh)); gl.attachShader(p, sh); }
+  gl.linkProgram(p); const u = {}, n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS);
+  for (let i = 0; i < n; i++) { const k = gl.getActiveUniform(p, i).name.replace('[0]', ''); u[k] = gl.getUniformLocation(p, k); } return {p, u};
+}
+const QUAD = `out vec2 uv; void main(){ vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2); uv=p; gl_Position=vec4(p*2.-1.,0,1); }`;
+// one burst: every spark is a closed formula of time, drawn several times along its own past
+const spark = program(`
+in vec4 a; in vec4 b; // direction, random; randoms
+uniform vec4 uC; uniform vec3 uC1,uC2,uP0,uP1; uniform float uAge,uLife,uSize,uType,uStep; uniform int uTrail;
+out vec3 vC; flat out float vS;
+mat3 tilt(vec3 r){ vec3 s=sin(r),c=cos(r); return mat3(c.y*c.z,s.x*s.y*c.z-c.x*s.z,c.x*s.y*c.z+s.x*s.z, c.y*s.z,s.x*s.y*s.z+c.x*c.z,c.x*s.y*s.z-s.x*c.z, -s.y,s.x*c.y,c.x*c.y); }
+uniform mat3 uView; uniform vec3 uF;
+vec4 place(vec2 A,vec2 off){ float ca=cos(A.x),sa=sin(A.x),ce=cos(A.y),se=sin(A.y); vec3 v=uView*(vec3(sa*ce,ca*ce,se)+vec3(ca,-sa,0.)*off.x+vec3(-sa*se,-ca*se,ce)*off.y); float z=-v.z; return z<.08?vec4(9.,9.,0.,1.):vec4(v.xy/z*uF.xy,0.,1.); }
+void main(){
+  float back=float(gl_InstanceID)*uStep, t=uAge-back, f=float(gl_InstanceID)/float(max(uTrail,1)), life=uLife*(.72+.40*b.x), size=.0024*(.70+.75*b.y);
+  vec3 dir=a.xyz, col=uC1; vec2 p; float k=2.3,gr=.060,sp=.86+.14*a.w,glow=1.;
+  if(uType>7.5){ // rising rocket: sparks shed along the path
+    float e=a.w*uP0.z, s=uAge-e, u=clamp(e/uP0.z,0.,1.), w=1.-(1.-u)*(1.-u);
+    p=mix(uP0.xy,uP1.xy,vec2(u,w))+vec2(.0022*sin(e*21.+uP1.z),0.)+dir.xy*.020*s*(1.+s)-vec2(0.,.06*s*s);
+    float L=.20+.55*b.x*b.x; glow=s<0.||s>L?0.:pow(1.-s/L,1.6)*1.5; col=mix(uC1,uC2,clamp(s/L*1.3,0.,1.)); size=.0030*(.5+b.y)*(1.-.5*s/L);
+    if(gl_VertexID<3&&uAge<uP0.z){ float q=uAge/uP0.z; p=mix(uP0.xy,uP1.xy,vec2(q,1.-(1.-q)*(1.-q)))+vec2(.0022*sin(uAge*21.+uP1.z),0.); glow=5.; size=.0075; col=vec3(.82,1.,.92); }
+  } else {
+    if(uType>1.5&&uType<2.5){ k=1.65; gr=.115; sp=.70+.30*a.w; }                                   // willow
+    else if(uType>2.5&&uType<3.5){ if(b.z<.72){ float an=b.w*6.2832; dir=vec3(cos(an),sin(an),0.); sp=1.02+.03*a.w; } else { sp=.42*(.8+.2*a.w); col=uC2; } }   // ring with a core
+    else if(uType>4.5&&uType<5.5){ float arm=floor(b.z*13.); float an=arm*2.39996,y=1.-2.*(arm+.5)/13.,r=sqrt(1.-y*y); dir=normalize(vec3(cos(an)*r,y,sin(an)*r)+a.xyz*.055); sp=(.12+.95*b.w); gr=.085; k=1.9; size*=1.35; } // palm
+    dir=tilt(uC.zzz*vec3(1.,1.7,2.3))*dir;
+    float s=(1.-exp(-k*max(t,0.)))/k; vec3 q=dir*sp*uSize*k*s; q.y-=gr*(max(t,0.)-s)/k*1.6; q.x+=.006*t*t;
+    float per=1./(1.-q.z*.55); p=uC.xy+q.xy*per; size*=per*(1.+uSize*.9);
+    float late=clamp(t/life,0.,1.); glow=t<0.?0.:pow(1.-late,1.15)*(1.+3.*exp(-t*7.));
+    if(uType<.5){ col=mix(uC1,uC2,smoothstep(.30,.52,late+.10*b.z)); glow*=late>.72?.45+.9*step(.5,fract(b.x*9.+uAge*11.)):1.; }
+    else if(uType<1.5) col=mix(mix(vec3(.70,1.,.88),uC1,smoothstep(.0,.12,late)),uC2,smoothstep(.34,.78,late+.12*b.z));
+    else if(uType<2.5){ col=mix(mix(vec3(.80,1.,.90),uC1,smoothstep(0.,.18,late)),uC2,smoothstep(.22,.70,late+.10*b.z)); glow*=.72+.5*step(.55,fract(b.x*17.+uAge*9.)); }
+    else if(uType>3.5&&uType<4.5){ float w=.42+.42*b.x; col=mix(uC1,uC2,late); if(late>w) col=mix(uC2,vec3(.80,1.,.94),.32); float z=late-w; glow=z<0.?glow*.55:exp(-z*11.)*5.*step(.4,fract(b.z*31.+uAge*23.)); if(z>0.){ p+=(vec2(b.y,b.w)-.5)*.035*smoothstep(0.,.05,z); size*=1.4; } } // crackle
+    else if(uType>4.5) col=mix(mix(vec3(.80,1.,.90),uC1,smoothstep(0.,.16,late)),uC2,clamp(smoothstep(.45,.95,b.w)*smoothstep(.04,.3,late)+late*.4,0.,1.));
+    if(uType<1.5&&b.y>.70) col=mix(col,uC2,.85); // a second color woven through
+    { glow*=pow(1.-f,1.6)*(f>0.?.72:1.5); if(f>0.) col=mix(col,mix(col,uC2,.55)*.8,f*.8); size*=1.-.55*f; }
+  }
+  float px=size*uF.z*2.6, q2=max(px,1.5); vC=col*glow*uC.w*min(1.,px*px/(q2*q2)); vS=0.;
+  gl_PointSize=q2; gl_Position=glow>.003?(uType>7.5?place(uP1.xy,p-uP1.xy):place(uC.xy,p-uC.xy)):vec4(9.,9.,0.,1.); }`, `
+in vec3 vC; flat in float vS; out vec4 o; void main(){ float d=length(gl_PointCoord*2.-1.); if(d>1.) discard; o=vec4(vC*(exp(-d*d*5.)*2.2+(1.-d)*.12),1.); }`);
+
+// a painted aurora: thousands of sparks, each one shot up from the line again and again, so they hang together as a curtain
+const POINTS = 64, silk = program(`
+in vec4 a; in vec4 b; uniform vec3 uP[64]; uniform vec3 uC1,uC2; uniform float uT,uEnds,uSeed,uK,uGap; uniform int uN,uTrail; out vec3 vC; flat out float vS;
+uniform mat3 uView; uniform vec3 uF;
+vec4 place(vec2 A,vec2 off){ float ca=cos(A.x),sa=sin(A.x),ce=cos(A.y),se=sin(A.y); vec3 v=uView*(vec3(sa*ce,ca*ce,se)+vec3(ca,-sa,0.)*off.x+vec3(-sa*se,-ca*se,ce)*off.y); float z=-v.z; return z<.08?vec4(9.,9.,0.,1.):vec4(v.xy/z*uF.xy,0.,1.); }
+float h1(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y); }
+void main(){
+  float f=a.w*63., bk=float(gl_InstanceID), tr=bk/float(uTrail); int i=int(f); vS=0.; vC=vec3(0.); gl_Position=vec4(9.,9.,0.,1.); gl_PointSize=1.; if(i>=uN-1) return;
+  vec3 P=mix(uP[i],uP[i+1],f-float(i)); float now=uT-bk*(b.y<.15?.014:.026), t=now-P.z-b.x*.22; if(t<0.) return;
+  float arc=f*uGap, ends=smoothstep(0.,10.,f+.5)*smoothstep(0.,10.,uEnds-f); vec2 p=P.xy+vec2(0.,(.007*sin(arc*7.+now*1.1+uSeed)-.0035*t)*uK); vec3 col; float glow, size=.0021*(.65+.85*b.w);
+  if(b.y<.15){ // the lit fuse itself
+    if(bk>3.) return; float drop=max(0.,t-4.6-b.z*.8); p+=a.xy*.0055*(1.+.5*sin(now*5.+b.w*40.)); p.y-=.075*drop*drop; p.x+=a.x*.03*drop; float tw=step(.45,fract(b.w*19.+now*(5.+4.*b.z)));
+    glow=(2.6*exp(-t*3.4)+.42*tw)*(1.-smoothstep(5.0,6.8,t))*(.35+.65*ends)*(1.-tr*.5); col=mix(uC1,vec3(.85,1.,.94),.22); size*=1.15;
+  } else {
+    float per=1.15+.95*b.z, c=floor(t/per), s=t-c*per; if(c*per>4.9) return; float r1=h1(vec2(b.x*91.+c,b.w*37.+c*3.1)), r2=h1(vec2(b.w*53.+c*1.7,b.x*71.+c)), late=s/per;
+    float ray=.46+.30*pow(.5+.5*sin(arc*21.+uSeed*3.+t*.5+1.8*sin(arc*8.3+uSeed)),1.4)+.24*pow(.5+.5*sin(arc*67.-t*.7+2.*sin(arc*23.)),2.), tall=(.030+.205*r1*sqrt(r1))*(.30+.70*ends)*ray*uK*(c<.5?1.22:1.);
+    float up=tall*(1.-exp(-3.4*s))*1.08; float side=(r2-.5)*(c<.5?.115:.050)*(1.-exp(-2.2*s))*uK+up*.20*sin(uSeed*2.+arc*2.4);
+    p+=vec2(side,up-.040*s*s*(1.+.5*r2)); float q=clamp(up/(.150*uK),0.,1.); col=mix(uC1,uC2,smoothstep(.10,.92,q+.30*(r2-.5)+.18*late*late)); col=mix(col,vec3(.80,1.,.92),.30*exp(-s*13.));
+    float tw=late>.5?.40+1.15*step(.5,fract(b.w*23.+now*(8.+5.*r2))):1.; glow=pow(1.-late,1.15)*(.95+1.1*exp(-s*8.))*tw*(.45+.55*ends)*mix(1.,.62,smoothstep(1.,5.,t));
+    float snapT=t-4.2-1.6*b.w; if(b.z>.72&&snapT>0.&&snapT<.10&&bk<.5){ glow+=2.6; size*=1.25; col=vec3(.85,1.,.95); } // last crackle
+    glow*=pow(1.-tr,1.25)*(bk>0.?.66:1.35); size*=1.-.5*tr; if(bk>0.) col=mix(col,uC2,.25*tr);
+  }
+  float px=size*uF.z*2.6, q2=max(px,1.5); vC=col*glow*1.05*min(1.,px*px/(q2*q2)); if(glow<.004) return; gl_PointSize=q2; gl_Position=place(P.xy,p-P.xy); }`, `
+in vec3 vC; flat in float vS; out vec4 o; void main(){ float d=length(gl_PointCoord*2.-1.); if(d>1.) discard; o=vec4(vC*(exp(-d*d*5.)*2.2+(1.-d)*.12),1.); }`);
+
+const puff = program(`in vec4 a; in vec4 b; uniform mat3 uView; uniform vec3 uF;
+vec4 place(vec2 A,vec2 off){ float ca=cos(A.x),sa=sin(A.x),ce=cos(A.y),se=sin(A.y); vec3 v=uView*(vec3(sa*ce,ca*ce,se)+vec3(ca,-sa,0.)*off.x+vec3(-sa*se,-ca*se,ce)*off.y); float z=-v.z; return z<.08?vec4(9.,9.,0.,1.):vec4(v.xy/z*uF.xy,0.,1.); }
+ out vec2 q; out vec4 c;
+void main(){ vec2 v=vec2(gl_VertexID&1,gl_VertexID>>1)*2.-1.; q=v*.5+.5; float s=sin(a.w),k=cos(a.w); v=mat2(k,s,-s,k)*v*a.z; c=b; gl_Position=place(a.xy,v); }`, `
+in vec2 q; in vec4 c; out vec4 o; uniform sampler2D uTex; void main(){ float a=texture(uTex,q).a*c.a; o=vec4(c.rgb*a,0.); }`);
+const dot = program(`in vec4 a; in vec4 b; uniform float uAsp,uH; out vec4 c; void main(){ c=b; gl_PointSize=clamp(a.z*uH,1.5,400.); gl_Position=vec4(a.x/uAsp*2.,a.y*2.-1.,0.,1.); }`, `
+in vec4 c; out vec4 o; void main(){ float d=length(gl_PointCoord*2.-1.); if(d>1.) discard; float s=c.a>.5?exp(-d*d*4.)*.7+exp(-d*d*40.)*1.6:exp(-d*3.2)*(1.-d); o=vec4(c.rgb*s,0.); }`);
+
+const down = program(QUAD, `in vec2 uv; out vec4 o; uniform sampler2D uTex; uniform vec2 uPix; void main(){ vec2 d=uPix; vec3 c=texture(uTex,uv).rgb*4.+texture(uTex,uv+d).rgb+texture(uTex,uv-d).rgb+texture(uTex,uv+vec2(d.x,-d.y)).rgb+texture(uTex,uv+vec2(-d.x,d.y)).rgb; o=vec4(min(c/8.,vec3(30.)),1.); }`);
+const upP = program(QUAD, `in vec2 uv; out vec4 o; uniform sampler2D uTex; uniform vec2 uPix; void main(){ vec2 d=uPix; vec3 c=texture(uTex,uv+vec2(-2.*d.x,0)).rgb+texture(uTex,uv+vec2(2.*d.x,0)).rgb+texture(uTex,uv+vec2(0,2.*d.y)).rgb+texture(uTex,uv+vec2(0,-2.*d.y)).rgb;
+  c+=2.*(texture(uTex,uv+d).rgb+texture(uTex,uv-d).rgb+texture(uTex,uv+vec2(d.x,-d.y)).rgb+texture(uTex,uv+vec2(-d.x,d.y)).rgb); o=vec4(c/12.*.86,1.); }`);
+// the camera picture, dimmed to an evening, lit by the fireworks, with the hand kept in front of them
+const stage = program(QUAD, `in vec2 uv; out vec4 o; uniform sampler2D uCam,uFire,uBloom,uHand; uniform vec2 uFit; uniform float uT,uDay,uOn; uniform vec4 uL[4]; uniform vec3 uLc[4]; uniform float uAsp;
+vec3 aces(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
+float r(vec2 p){ p=fract(p*vec2(.1031,.1130)); p+=dot(p,p.yx+33.33); return fract((p.x+p.y)*p.x*37.1); }
+void main(){
+  vec2 q=(uv-.5)*uFit+.5; vec3 v=texture(uCam,vec2(q.x,1.-q.y)).rgb; float hand=smoothstep(.12,.62,texture(uHand,vec2(uv.x,1.-uv.y)).r);
+  vec3 night=mix(vec3(.060,.125,.200),vec3(.024,.047,.105),smoothstep(0.,.9,uv.y)); v=mix(night,v,uOn);
+  float l=dot(v,vec3(.3,.59,.11)); vec3 dusk=mix(v,l*vec3(.80,.93,1.16),.38*uDay); dusk=pow(dusk,vec3(1.+.42*uDay))*mix(.90,.44,uDay);
+  vec3 glow=vec3(0.); for(int i=0;i<4;i++){ vec2 d=(uv-uL[i].xy)*vec2(uAsp,1.); glow+=uLc[i]*(.30+1.25/(1.+dot(d,d)*7.)); }
+  vec3 c=dusk+(v*.75+.018)*glow*.27*(1.+.2*hand);
+  vec3 f=texture(uFire,uv).rgb*(1.-.997*hand)*.95+texture(uBloom,uv).rgb*.125*(1.-.95*hand); f=pow(aces(f*1.25),vec3(1./2.2));
+  c=1.-(1.-clamp(c,0.,1.))*(1.-f); vec2 e=uv-.5; c*=1.-.34*dot(e,e); c+=(r(gl_FragCoord.xy+floor(uT*18.)*vec2(17.3,41.7))-.5)*.018; o=vec4(c,1.); }`);
+
+function drawPuff() { // soft, broken smoke
+  const n = 256, c = document.createElement('canvas'); c.width = c.height = n; const g = c.getContext('2d'), im = g.createImageData(n, n); const G = Array.from({length: 4096}, Math.random), at = (x, y) => G[((y & 63) << 6) + (x & 63)];
+  const N = (x, y) => { const a = Math.floor(x), b = Math.floor(y); let u = x - a, v = y - b; u = u * u * (3 - 2 * u); v = v * v * (3 - 2 * v); return (at(a, b) * (1 - u) + at(a + 1, b) * u) * (1 - v) + (at(a, b + 1) * (1 - u) + at(a + 1, b + 1) * u) * v; };
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { const X = x / n * 2 - 1, Y = y / n * 2 - 1, r = Math.hypot(X, Y); let f = 0, a = .5, k = 4; for (let i = 0; i < 5; i++) { f += a * N(x / n * k + i * 9, y / n * k + i * 5); a *= .5; k *= 2; } const v = Math.max(0, 1 - r) ** 1.4 * Math.max(0, f * 2.1 - .55); const i = (y * n + x) * 4; im.data[i] = im.data[i + 1] = im.data[i + 2] = 255; im.data[i + 3] = Math.min(255, v * 255); }
+  g.putImageData(im, 0, 0); return c;
+}
+
+/* ---------- buffers and targets ---------- */
+gl.getExtension('OES_texture_float_linear'); const hdr = !!(gl.getExtension('EXT_color_buffer_float') || gl.getExtension('EXT_color_buffer_half_float'));
+const soft = (mip) => { for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, mip ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b); };
+const image = src => { const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, src); gl.generateMipmap(gl.TEXTURE_2D); soft(true); return t; };
+const puffT = image(drawPuff());
+function target(w, h) { const t = gl.createTexture(), f = gl.createFramebuffer(); gl.bindTexture(gl.TEXTURE_2D, t); gl.texStorage2D(gl.TEXTURE_2D, 1, hdr ? gl.RGBA16F : gl.RGBA8, w, h); soft(); gl.bindFramebuffer(gl.FRAMEBUFFER, f); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0); return {t, f, w, h}; }
+const COUNT = 1600, seeds = new Float32Array(COUNT * 8);
+for (let i = 0; i < COUNT; i++) { const z = Math.random() * 2 - 1, a = Math.random() * 6.2832, r = Math.sqrt(1 - z * z); seeds.set([Math.cos(a) * r, Math.sin(a) * r, z, Math.random(), Math.random(), Math.random(), Math.random(), Math.random()], i * 8); }
+const mkVao = (prog, data, div) => { const v = gl.createVertexArray(), b = gl.createBuffer(); gl.bindVertexArray(v); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, data, data.length ? gl.STATIC_DRAW : gl.DYNAMIC_DRAW); ['a', 'b'].forEach((n, i) => { const l = gl.getAttribLocation(prog.p, n); if (l < 0) return; gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 4, gl.FLOAT, false, 32, i * 16); if (div) gl.vertexAttribDivisor(l, 1); }); gl.bindVertexArray(null); return {v, b}; };
+const SILK = 4200, silkSeeds = new Float32Array(SILK * 8); for (let i = 0; i < SILK; i++) { const n = Math.random() * 6.2832, r = Math.sqrt(Math.random()); silkSeeds.set([Math.cos(n) * r, Math.sin(n) * r, 0, (i + Math.random()) / SILK, Math.random(), Math.random(), Math.random(), Math.random()], i * 8); }
+const silkV = mkVao(silk, silkSeeds), sparkV = mkVao(spark, seeds), puffV = mkVao(puff, new Float32Array(0), true), dotV = mkVao(dot, new Float32Array(0)), blank = gl.createVertexArray();
+
+let W = 0, H = 0, asp = 1, quality = 1, S, chain = [];
+function resize() {
+  const d = Math.min(devicePixelRatio || 1, 1.6) * quality; W = cv.width = Math.max(2, Math.round(innerWidth * d)); H = cv.height = Math.max(2, Math.round(innerHeight * d)); asp = W / H;
+  for (const c of [S, ...chain]) if (c) { gl.deleteTexture(c.t); gl.deleteFramebuffer(c.f); }
+  S = target(W, H); chain = []; for (let i = 1; i < 7; i++) chain.push(target(Math.max(2, W >> i), Math.max(2, H >> i)));
+}
+resize(); addEventListener('resize', resize);
+
+/* ---------- where the phone is looking. The sky is a sphere: x is the turn to the right, y the height above the horizon, in radians ---------- */
+let video = null, look = [0, .30], north = null, sensed = 0, F = [1, 1, 1], fit = [1, 1], VIEW3 = new Float32Array(9);
+let Q = null, aim = null; // smoothed and measured turn of the phone, as quaternions
+addEventListener('deviceorientation', e => { if (e.beta == null || e.gamma == null) return; sensed = performance.now();
+  const r = Math.PI / 360, a = (e.alpha || 0) * r, b = e.beta * r, g = e.gamma * r, ca = Math.cos(a), sa = Math.sin(a), cb = Math.cos(b), sb = Math.sin(b), cg = Math.cos(g), sg = Math.sin(g); // turn about z, then x, then y
+  aim = [ca * sb * cg - sa * cb * sg, ca * cb * sg + sa * sb * cg, ca * sb * sg + sa * cb * cg, ca * cb * cg - sa * sb * sg]; });
+function sight(dt) {
+  const vw = video && video.videoWidth || 720, vh = video && video.videoHeight || 1280, k = Math.max(W / vw, H / vh); fit = [W / (vw * k), H / (vh * k)];
+  const f = Math.max(vw, vh) / 2 / Math.tan(32 * Math.PI / 180) * k; F = [2 * f / W, 2 * f / H, f]; // a phone's main camera sees about 64 degrees along its long side
+  let right, up, back;
+  if (aim) {
+    if (!Q) Q = [...aim]; const s = Q[0] * aim[0] + Q[1] * aim[1] + Q[2] * aim[2] + Q[3] * aim[3] < 0 ? -1 : 1, m = 1 - Math.exp(-dt * 26); Q = Q.map((v, i) => v + (aim[i] * s - v) * m); const n = Math.hypot(...Q); Q = Q.map(v => v / n);
+    const [x, y, z, w] = Q, C = [[1 - 2 * (y * y + z * z), 2 * (x * y + w * z), 2 * (x * z - w * y)], [2 * (x * y - w * z), 1 - 2 * (x * x + z * z), 2 * (y * z + w * x)], [2 * (x * z + w * y), 2 * (y * z - w * x), 1 - 2 * (x * x + y * y)]]; // the phone's own axes, seen from the ground
+    const t = ((screen.orientation && screen.orientation.angle) || window.orientation || 0) * Math.PI / 180, co = Math.cos(t), si = Math.sin(t);
+    right = [0, 1, 2].map(i => C[0][i] * co - C[1][i] * si); up = [0, 1, 2].map(i => C[0][i] * si + C[1][i] * co); back = C[2];
+    const flat = Math.hypot(back[0], back[1]); if (north == null && flat > .25) north = Math.atan2(-back[0], -back[1]);
+    const c = Math.cos(north || 0), d = Math.sin(north || 0), turn = v => [v[0] * c - v[1] * d, v[0] * d + v[1] * c, v[2]]; [right, up, back] = [right, up, back].map(turn);
+  } else { const [a, e] = still; right = [Math.cos(a), -Math.sin(a), 0]; up = [-Math.sin(a) * Math.sin(e), -Math.cos(a) * Math.sin(e), Math.cos(e)]; back = [-Math.sin(a) * Math.cos(e), -Math.cos(a) * Math.cos(e), -Math.sin(e)]; }
+  for (let i = 0; i < 3; i++) { VIEW3[i * 3] = right[i]; VIEW3[i * 3 + 1] = up[i]; VIEW3[i * 3 + 2] = back[i]; } look = toSheet([0, 0]);
+}
+let still = [0, .30]; // without motion sensors the view stays put
+const near = (a, b) => a + 6.2831853 * Math.round((b - a) / 6.2831853);
+function toSheet(c) { const x = c[0] / F[0], y = c[1] / F[1], m = VIEW3, w = [0, 1, 2].map(i => m[i * 3] * x + m[i * 3 + 1] * y - m[i * 3 + 2]), n = Math.hypot(...w); return [near(Math.atan2(w[0], w[1]), look[0]), Math.asin(w[2] / n)]; }
+function toEye(p) { const ce = Math.cos(p[1]), w = [Math.sin(p[0]) * ce, Math.cos(p[0]) * ce, Math.sin(p[1])], m = VIEW3, v = [0, 1, 2].map(i => m[i] * w[0] + m[3 + i] * w[1] + m[6 + i] * w[2]); return v[2] > -.08 ? null : [v[0] / -v[2] * F[0], v[1] / -v[2] * F[1]]; }
+const toClip = q => [(q[0] - .5) / fit[0] * 2, (.5 - q[1]) / fit[1] * 2];
+
+/* ---------- fireworks ---------- */
+const hex = (r, g, b) => [r, g, b];
+const EMERALD = hex(.05, 1, .30), MINT = hex(.12, 1, .42), TEAL = hex(.04, .80, .78), VIOLET = hex(.40, .10, 1), MAGENTA = hex(1, .07, .62), ROSE = hex(1, .24, .40), INDIGO = hex(.12, .20, 1), ICE = hex(.42, .86, 1), LIME = hex(.13, 1, .15), GOLD = MINT, WHITE = ICE;
+const PAIRS = [[MINT, VIOLET], [EMERALD, TEAL], [MAGENTA, VIOLET], [VIOLET, ROSE], [EMERALD, MAGENTA], [TEAL, INDIGO], [ROSE, VIOLET], [LIME, EMERALD], [ICE, INDIGO], [MINT, MAGENTA]]; // each one fades from the first color to the second
+// type: 0 peony, 1 chrysanthemum, 2 willow, 3 ring, 4 crackle, 5 palm
+const TYPE = [{n: 900, trail: 7, step: .014, life: 2.0, s: .17}, {n: 480, trail: 24, step: .016, life: 2.4, s: .20}, {n: 380, trail: 40, step: .026, life: 4.0, s: .185}, {n: 620, trail: 9, step: .014, life: 2.1, s: .175}, {n: 850, trail: 4, step: .018, life: 2.7, s: .165}, {n: 900, trail: 18, step: .018, life: 2.6, s: .20}];
+let T = 0, bursts = [], rockets = [], puffs = [], lastType = -1, lastPair = -1;
+const pick = (n, last) => { let k; do k = Math.random() * n | 0; while (k === last); return k; }, clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+const pan = x => clamp((x - look[0]) / .6, -1, 1);
+function burst(x, y, o = {}) {
+  const type = o.type ?? (lastType = pick(6, lastType)), pair = o.pair || PAIRS[lastPair = pick(PAIRS.length, lastPair)], k = TYPE[type], size = k.s * (o.size || 1);
+  bursts.push({x, y, t: T + (o.wait || 0), type, c1: pair[0], c2: pair[1], n: Math.min(COUNT, Math.round(k.n * (o.dense || 1))), trail: k.trail, step: k.step, life: k.life * (o.life || 1), size, spin: Math.random() * 6, power: o.power || 1, lit: o.quiet ? 0 : 1});
+  if (bursts.length > 22) bursts.shift();
+  if (!o.quiet) { for (let i = 0; i < (o.size > 1.3 ? 12 : 6); i++) { const a = Math.random() * 6.28, r = size * .75 * Math.sqrt(Math.random()); puffs.push({x: x + Math.cos(a) * r, y: y + Math.sin(a) * r, vx: Math.cos(a) * .012 + .008, vy: Math.sin(a) * .010 + .003, s: size * (.45 + .4 * Math.random()), r: a, t: T, life: 7 + 4 * Math.random()}); } if (puffs.length > 90) puffs.splice(0, puffs.length - 90); boom(pan(x), o.size || 1, type); }
+}
+function giant(x, y, power) { // several shells at one point
+  const p = PAIRS[[0, 2, 3, 4, 9][Math.random() * 5 | 0]], s = 1.15 + .70 * power;
+  burst(x, y, {type: 1, pair: p, size: s, dense: 1.7, life: 1.35, power: .95}); burst(x, y, {type: 0, pair: [p[1], p[0]], size: s * .55, quiet: 1, power: .7}); burst(x, y, {type: 3, pair: [p[1], p[0]], size: s * .86, quiet: 1, wait: .10});
+  burst(x, y, {type: 2, pair: [p[1], p[0]], size: s * 1.02, dense: 1.4, quiet: 1, wait: .22, power: .85}); if (power > .5) for (let i = 0; i < 6; i++) { const a = i / 6 * 6.283 + .4, r = TYPE[1].s * s * .8; burst(x + Math.cos(a) * r, y + Math.sin(a) * r * .9, {type: 4, pair: [p[1], ICE], size: .42, dense: .4, quiet: 1, wait: .75 + .07 * i}); }
+  crackle(pan(x), 1.0);
+}
+function launch(x, y, o = {}) { // from the hand up into the part of the sky you are looking at
+  const half = Math.atan(1 / F[1]), h = clamp((y - look[1]) / half * .5 + .5, 0, 1), top = o.top ?? clamp(Math.max(y + .16, look[1] + half * (.10 + .55 * h)), .02, 1.30), dur = o.dur || .75 + .85 * clamp(top - y, 0, 1);
+  rockets.push({x0: x, y0: Math.min(y, top - .08), x1: x + (Math.random() - .5) * .10, y1: top, t: T, dur, seed: Math.random() * 6, hand: o.hand, big: o.big || 0, open: false}); if (rockets.length > 14) rockets.shift(); whistle(pan(x), dur, o.big);
+}
+const where = r => { const q = clamp((T - r.t) / r.dur, 0, 1); return [r.x0 + (r.x1 - r.x0) * q, r.y0 + (r.y1 - r.y0) * (1 - (1 - q) * (1 - q))]; };
+function pop(r) { if (r.done) return; const [x, y] = where(r); r.done = T; r.cut = T - r.t; r.big ? giant(x, y, r.big) : burst(x, y, {size: .85 + .4 * Math.random()}); }
+function popAll(hand) { let n = 0; for (const r of rockets) if (!r.done && !r.big && (hand == null || r.hand === hand) && T - r.t > .08) { pop(r); n++; } return n; }
+
+/* ---------- painting an aurora: a line that follows a hand or a finger, written large across the sky ---------- */
+const LINE = new Float32Array(POINTS * 3), pens = new Map(); let auroras = [], lastSilk = -1;
+const SILKS = [[EMERALD, VIOLET], [EMERALD, MAGENTA], [LIME, VIOLET], [TEAL, MAGENTA]];
+const glowOf = r => { const a = T - r.pts[0][2], b = T - r.pts[r.pts.length - 1][2]; return clamp(a / .4, 0, 1) * (1 - clamp((b - 4.4) / 2.2, 0, 1)); };
+const WIDE = 2.1; // the line in the sky is wider than the hand moves, so you can turn and follow it
+function paint(key, trail) { // trail: where the hand has just been, oldest first
+  const p = SILKS[lastSilk = pick(SILKS.length, lastSilk)], mid = [(trail[0][0] + trail.at(-1)[0]) / 2, trail.reduce((n, q) => n + q[1], 0) / trail.length], lift = Math.max(.16, look[1] + .10);
+  const big = q => [mid[0] + (q[0] - mid[0]) * WIDE, clamp(lift + (q[1] - mid[1]) * 1.15, .04, 1.15)], from = big(trail[0]), arc = trail.reduce((n, q, i) => i ? n + Math.hypot(big(q)[0] - big(trail[i - 1])[0], big(q)[1] - big(trail[i - 1])[1]) : 0, 0), gap = Math.max(1.25, arc * 1.4) / (POINTS - 1);
+  const r = {pts: [[...from, T]], c1: p[0], c2: p[1], seed: Math.random() * 6.283, gap, ends: 0, crack: false, open: true}; auroras.push(r); if (auroras.length > 2) auroras.shift();
+  pens.set(key, {r, big, at: [...from], tip: [...from], goal: trail.slice(1).map(big), quiet: T}); sizzle(true); hit('sweep');
+}
+const guide = (key, x, y) => { const p = pens.get(key); if (p) p.goal.push(p.big([x, y])); };
+function finish(key) { const p = pens.get(key); if (p) p.last = true; }
+function movePens(dt) {
+  let speed = 0, side = 0;
+  for (const [key, p] of pens) { const r = p.r; let left = p.goal.reduce((s, g, i) => s + Math.hypot(g[0] - (i ? p.goal[i - 1] : p.at)[0], g[1] - (i ? p.goal[i - 1] : p.at)[1]), 0), go = Math.min(left, Math.max(.9, left * (p.rate || 9)) * dt);
+    while (go > 0 && p.goal.length) { const g = p.goal[0], d = Math.hypot(g[0] - p.at[0], g[1] - p.at[1]); if (d <= go) { p.at = g; p.goal.shift(); go -= d; } else { p.at = [p.at[0] + (g[0] - p.at[0]) * go / d, p.at[1] + (g[1] - p.at[1]) * go / d]; go = 0; } }
+    const k = 1 - Math.exp(-dt * 13), old = p.tip; p.tip = [old[0] + (p.at[0] - old[0]) * k, old[1] + (p.at[1] - old[1]) * k]; let e = r.pts[r.pts.length - 1], d = Math.hypot(p.tip[0] - e[0], p.tip[1] - e[1]);
+    while (d >= r.gap && r.pts.length < POINTS) { const f = r.gap / d; e = [e[0] + (p.tip[0] - e[0]) * f, e[1] + (p.tip[1] - e[1]) * f, T]; r.pts.push(e); d -= r.gap; }
+    const v = Math.hypot(p.tip[0] - old[0], p.tip[1] - old[1]) / Math.max(dt, .001); if (v > .12) p.quiet = T; speed = Math.max(speed, Math.min(1, v / 1.2)); side = pan(p.tip[0]);
+    if (r.pts.length >= POINTS || T - p.quiet > .45 || (p.last && !p.goal.length && Math.hypot(p.at[0] - p.tip[0], p.at[1] - p.tip[1]) < .01)) { pens.delete(key); r.open = false; } }
+  sizzle(speed > .02, speed, side);
+  for (const r of auroras) { r.ends += (r.pts.length - 1 - r.ends) * (1 - Math.exp(-dt * 7)); if (!r.open && !r.crack && T - r.pts[r.pts.length - 1][2] > 3.7) { r.crack = true; crackle(pan(r.pts[r.pts.length >> 1][0]), 0, .55); } }
+  auroras = auroras.filter(r => r.open || T - r.pts[r.pts.length - 1][2] < 7.6);
+}
+// an open palm that glides up and down like a wave. After three seconds without a stop, the line it drew lights up
+const WAVE = 3;
+function sweep(s) {
+  const [x, y] = palmOf(s), key = 'hand' + s.id, pen = pens.get(key); if (s.sense.isOpen) s.openT = T;
+  if (pen) { s.wave = null; s.swept = lastAct = T; s.far = pen.to > 0 ? Math.max(s.far, x) : Math.min(s.far, x); if (pen.last) return; // follow until the hand closes, turns back or has gone far enough
+    if (T - s.openT > .35 || Math.abs(x - s.far) > .08 || Math.abs(x - pen.x0) > .95) finish(key); else guide(key, x, y); return; }
+  if (T - (s.swept ?? -9) < .8 || T - (s.openT ?? -9) > .35) { s.wave = null; return; }
+  const w = s.wave || (s.wave = {t: T, way: [], turns: 0, turnT: T, dir: 0, top: y, k: 0}), way = w.way; way.push([x, y, T]);
+  // still moving? look at the ground covered in the last half second
+  let i = way.length - 1, run = 0; while (i > 0 && T - way[i - 1][2] < .5) { run += Math.hypot(way[i][0] - way[i - 1][0], way[i][1] - way[i - 1][1]); i--; }
+  if (T - w.t > .5 && (run < .045 || Math.hypot(...[0, 1].map(j => Math.max(...way.slice(i).map(q => q[j])) - Math.min(...way.slice(i).map(q => q[j])))) < .030)) { s.wave = null; return; }
+  // every clear change between rising and falling counts as a turn of the wave
+  if (!w.dir) { if (Math.abs(y - w.top) > .030) { w.dir = Math.sign(y - w.top); w.top = y; } } else if ((y - w.top) * w.dir > 0) w.top = y; else if (Math.abs(y - w.top) > .030) { w.dir = -w.dir; w.top = y; w.turns++; w.turnT = T; }
+  if (T - w.turnT > 1.9) { s.wave = null; return; }
+  const age = T - w.t; w.k = clamp(age / WAVE, 0, w.turns ? 1 : .22); if (w.turns) lastAct = T;
+  if (age < WAVE || w.turns < 2) return;
+  const line = stretch(way), wide = Math.abs(line.at(-1)[0] - line[0][0]); if (wide < .13) return;
+  s.wave = null; s.swept = T; s.far = x; paint(key, line); const p = pens.get(key); p.rate = 4; p.x0 = line[0][0]; p.to = Math.sign(line.at(-1)[0] - line[0][0]); if (line.at(-1) !== way.at(-1)) p.last = true;
+}
+// the widest one-way part of the path, with a limit, so there is room to go on
+function stretch(way) {
+  let best = [way[0], way[0]], from = 0, tip = 0, dir = 0; const wide = q => Math.abs(q.at(-1)[0] - q[0][0]), runs = [];
+  way.forEach((q, i) => { const d = q[0] - way[tip][0]; if (!dir) { if (Math.abs(d) > .03) { dir = Math.sign(d); tip = i; } } else if (d * dir >= 0) tip = i; else if (Math.abs(d) > .06) { runs.push(way.slice(from, tip + 1)); from = tip; dir = -dir; tip = i; } });
+  const end = way.slice(from); runs.push(end); for (const q of runs) if (wide(q) > wide(best)) best = q; if (wide(end) > .16) best = end;
+  let i = 0; while (i < best.length - 2 && Math.abs(best.at(-1)[0] - best[i][0]) > .60) i++; return best.slice(i);
+}
+
+/* ---------- sound, all synthesized ---------- */
+let ac = null, master, room, noise, muted = false;
+function audio() {
+  if (ac) { ac.resume(); return; } ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = muted ? 0 : .8; const cp = ac.createDynamicsCompressor(); master.connect(cp); cp.connect(ac.destination);
+  noise = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate); const d = noise.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  const ir = ac.createBuffer(2, ac.sampleRate * 2.6, ac.sampleRate); for (let c = 0; c < 2; c++) { const q = ir.getChannelData(c); let lp = 0; for (let i = 0; i < q.length; i++) { const t = i / ac.sampleRate; lp += ((Math.random() * 2 - 1) - lp) * .22; q[i] = lp * Math.exp(-t * 2.3) * (t < .04 ? t / .04 : 1); } } room = ac.createConvolver(); room.buffer = ir; const g = ac.createGain(); g.gain.value = .9; room.connect(g); g.connect(master);
+}
+function hiss(at, o) { const s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(), p = ac.createStereoPanner(); s.buffer = noise; s.loop = true; f.type = o.type || 'lowpass'; f.Q.value = o.q || .5; f.frequency.setValueAtTime(o.f0, at); f.frequency.exponentialRampToValueAtTime(o.f1, at + o.len); g.gain.setValueAtTime(.0001, at); g.gain.exponentialRampToValueAtTime(o.g, at + (o.in || .004)); g.gain.exponentialRampToValueAtTime(.0001, at + o.len); p.pan.value = (o.pan || 0) * .7; s.connect(f); f.connect(g); g.connect(p); p.connect(master); if (o.wet) p.connect(room); s.start(at, Math.random()); s.stop(at + o.len + .05); }
+let fuse = null; // the soft sizzle while a line is being painted
+function sizzle(on, v = .2, x = 0) {
+  if (!ac || (!fuse && !on)) return; if (!fuse) { const s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(), p = ac.createStereoPanner(); s.buffer = noise; s.loop = true; f.type = 'bandpass'; f.frequency.value = 5200; f.Q.value = .7; g.gain.value = 0; s.connect(f); f.connect(g); g.connect(p); p.connect(master); p.connect(room); s.start(); fuse = {g, f, p}; }
+  fuse.g.gain.setTargetAtTime(on ? .035 + .075 * v : 0, ac.currentTime, on ? .04 : .22); fuse.f.frequency.setTargetAtTime(4200 + 2600 * v, ac.currentTime, .08); fuse.p.pan.setTargetAtTime(x * .7, ac.currentTime, .06);
+}
+function boom(x, size, type) { if (!ac) return; const at = ac.currentTime + .42; const big = Math.min(2, size); hiss(at, {f0: 900 * big, f1: 60, len: .9 + .5 * big, g: .62 * big, pan: x, wet: 1}); hiss(at, {f0: 5000, f1: 700, len: .10, g: .20, pan: x, wet: 1});
+  const o = ac.createOscillator(), g = ac.createGain(); o.frequency.setValueAtTime(92, at); o.frequency.exponentialRampToValueAtTime(30, at + .5); g.gain.setValueAtTime(.75 * big, at); g.gain.exponentialRampToValueAtTime(.0001, at + .75); o.connect(g); g.connect(master); o.start(at); o.stop(at + .8); if (type === 4 || type === 2) crackle(x, type === 4 ? 1.0 : 1.5); }
+function crackle(x, wait, v = 1) { if (!ac) return; const at = ac.currentTime + .25 + wait; for (let i = 0; i < 34; i++) hiss(at + Math.random() * 1.1, {type: 'highpass', f0: 2600 + 3000 * Math.random(), f1: 2500, len: .03 + .02 * Math.random(), g: (.03 + .06 * Math.random()) * v, in: .001, pan: clamp(x + Math.random() - .5, -1, 1)}); }
+function whistle(x, dur, big) { if (!ac) return; const at = ac.currentTime; hiss(at, {type: 'bandpass', q: 1.2, f0: big ? 500 : 900, f1: big ? 1500 : 2600, len: dur, g: big ? .22 : .10, in: .06, pan: x}); hiss(at, {f0: 1400, f1: 120, len: .16, g: .22, pan: x}); }
+
+const use = (t, i, l) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t); gl.uniform1i(l, i); };
+const on = (f, w, h) => { gl.bindFramebuffer(gl.FRAMEBUFFER, f); gl.viewport(0, 0, w, h); };
+const full = () => { gl.bindVertexArray(blank); gl.drawArrays(gl.TRIANGLES, 0, 3); };
+/* ---------- hands ---------- */
+const slots = [0, 1].map(id => ({id, sense: new HandSense(), p: null, show: null, seen: -9, flash: -9, charge: 0}));
+const LINKS = [[0, 1], [1, 2], [2, 3], [3, 4], [0, 5], [5, 6], [6, 7], [7, 8], [5, 9], [9, 10], [10, 11], [11, 12], [9, 13], [13, 14], [14, 15], [15, 16], [13, 17], [0, 17], [17, 18], [18, 19], [19, 20]];
+let camAsp = 4 / 3, lastHand = -99, lastAct = 0, ear = null;
+function onHands(list, ms) { // list: hands as arrays of 21 [x, y, z] in camera units 0 to 1
+  const free = new Set(slots), left = [...list], pairs = [];
+  for (const s of slots) if (s.p) for (const h of left) pairs.push([Math.hypot(s.p[0][0] - h[0][0], s.p[0][1] - h[0][1]), s, h]);
+  const got = new Map(); for (const [d, s, h] of pairs.sort((a, b) => a[0] - b[0])) if (d < .35 && free.has(s) && left.includes(h)) { got.set(s, h); free.delete(s); left.splice(left.indexOf(h), 1); }
+  for (const h of left) { const s = [...free].sort((a, b) => a.seen - b.seen)[0]; if (!s) break; if (T - s.seen > .4) { s.show = null; s.sense = new HandSense(); } got.set(s, h); free.delete(s); }
+  for (const s of slots) { const h = got.get(s); let ev;
+    if (h) { s.p = h; s.seen = T; lastHand = T; s.scr = h.map(toClip); const q = s.scr.map(toSheet); s.show = s.show ? s.show.map((o, i) => { const m = Math.hypot(q[i][0] - o[0], q[i][1] - o[1]), k = clamp(.35 + m * 9, .35, 1); return [o[0] + (q[i][0] - o[0]) * k, o[1] + (q[i][1] - o[1]) * k]; }) : q; ev = s.sense.read(h.map(v => [v[0] * camAsp, v[1], (v[2] || 0) * camAsp]), ms); }
+    else { ev = s.sense.lost(); if (T - s.seen > .5) s.p = null; }
+    if (s.show) act(s, ev); }
+}
+const tipOf = s => [(s.show[4][0] + s.show[12][0]) / 2, (s.show[4][1] + s.show[12][1]) / 2], palmOf = s => [(s.show[0][0] + s.show[9][0]) / 2, (s.show[0][1] + s.show[9][1]) / 2];
+const gliding = s => { const w = s.trace; return w.length > 1 && Math.abs(w.at(-1)[0] - w[0][0]) > .17; }; // sliding sideways fast
+function act(s, ev) {
+  s.trace = (s.trace || []).filter(q => T - q[1] < .25); if (s.seen === T) s.trace.push([palmOf(s)[0], T]);
+  const let_go = ev.includes('release');
+  for (const e of ev) {
+    if (e === 'snap') { if (!pens.has('hand' + s.id)) snap(s); }
+    else if (e === 'charge') { s.t0 = T; hit('fist'); }
+    else if (e === 'release') { s.let = T; const [x, y] = palmOf(s), k = s.charge; s.charge = 0; s.said = ['Giant firework', T]; launch(x, y, {hand: s.id, big: Math.max(.12, k), dur: .85}); hit('fist'); lastAct = T; }
+    else if (e === 'open' && !let_go && !pens.has('hand' + s.id) && !(s.wave && s.wave.turns) && !gliding(s)) { // every opening gives a firework: the rockets in flight, or a new one right at the palm
+      if (!popAll(s.id) && !popAll() && T - (s.let ?? -9) > .8) { const [x, y] = palmOf(s); burst(x, clamp(y, -.6, 1.25), {size: .9 + .3 * Math.random()}); }
+      hit('open'); lastAct = T; s.palm = T; s.said = ['Bloom', T]; }
+  }
+  if (s.p && s.seen === T) sweep(s);
+}
+function snap(s) { const [x, y] = tipOf(s); s.flash = T; s.said = ['Snap', T]; launch(x, y, {hand: s.id}); hit('snap'); lastAct = T; }
+/* ---------- listening for the snap: a short, bright click ---------- */
+function listen(stream) {
+  const src = ac.createMediaStreamSource(stream), hp = ac.createBiquadFilter(), an = ac.createAnalyser(); hp.type = 'highpass'; hp.frequency.value = 1700; an.fftSize = 1024; src.connect(hp); hp.connect(an); ear = {an, d: new Float32Array(1024), floor: .004, last: 0};
+}
+function hearSnap(ms) {
+  if (!ear) return; ear.an.getFloatTimeDomainData(ear.d); let top = 0; for (const v of ear.d) top = Math.max(top, Math.abs(v)); const click = top > Math.max(.022, ear.floor * 5) && ms - ear.last > 180; ear.floor += (Math.min(top, ear.floor * 3) - ear.floor) * .04; if (!click) return; ear.last = ms;
+  for (const s of slots) if (s.show && s.sense.hear(ms)) { snap(s); break; }
+}
+
+/* ---------- drawing ---------- */
+const setView = u => { gl.uniformMatrix3fv(u.uView, false, VIEW3); gl.uniform3f(u.uF, ...F); };
+const camT = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, camT); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([4, 8, 18, 255])); soft();
+const maskC = document.createElement('canvas'), mask = maskC.getContext('2d'), maskT = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, maskT); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4)); soft();
+const meter = document.createElement('canvas').getContext('2d', {willReadFrequently: true}); meter.canvas.width = meter.canvas.height = 12;
+let day = .5, dayAt = 0, hadMask = false, glows = []; const PUFF = new Float32Array(90 * 8), Lp = new Float32Array(16), Lc = new Float32Array(12);
+function lights() {
+  const all = []; for (const b of bursts) { const a = T - b.t; if (a < 0 || a > b.life || !b.lit) continue; const k = b.size / .17, e = (Math.exp(-a * 1.9) * 1.5 + Math.exp(-a * 14) * 2.2) * k * k * b.power * (1 - a / b.life), m = clamp(a / 1.2, 0, 1); all.push([b.x, b.y, e, [0, 1, 2].map(i => b.c1[i] * (1 - m * .5) + b.c2[i] * m * .5 + .12)]); }
+  for (const r of rockets) if (!r.done) all.push([...where(r), .10, [.45, 1, .75]]);
+  for (const r of auroras) { const v = glowOf(r); if (v > .02) for (const q of [.2, .5, .8]) { const p = r.pts[Math.floor(q * (r.pts.length - 1))]; all.push([p[0], p[1] + .05, .26 * v, [0, 1, 2].map(i => r.c1[i] * .75 + r.c2[i] * .25)]); } }
+  all.sort((a, b) => b[2] - a[2]); Lp.fill(0); Lc.fill(0); let n = 0; for (const l of all) { if (n > 3) break; const c = toEye(l); if (!c || Math.abs(c[0]) > 3.5 || Math.abs(c[1]) > 3.5) continue; Lp.set([c[0] * .5 + .5, c[1] * .5 + .5, 0, 0], n * 4); Lc.set(l[3].map(v => Math.min(1.9, v * l[2])), n * 3); n++; } return all;
+}
+function handMask() { // the hand and wrist as a soft shape, so the fireworks stay behind it
+  const seen = slots.filter(s => s.scr && T - s.seen < .5); if (!seen.length && !hadMask) return; hadMask = seen.length > 0; const w = maskC.width = 120, h = maskC.height = Math.round(120 / asp), at = q => [(q[0] * .5 + .5) * w, (.5 - q[1] * .5) * h];
+  mask.fillStyle = '#000'; mask.fillRect(0, 0, w, h); mask.lineCap = mask.lineJoin = 'round'; mask.strokeStyle = mask.fillStyle = '#fff';
+  for (const s of seen) { const p = s.scr.map(at), palm = Math.hypot(p[0][0] - p[9][0], p[0][1] - p[9][1]); mask.lineWidth = Math.max(2, palm * .29); mask.beginPath(); for (const [i, j] of LINKS) { mask.moveTo(...p[i]); mask.lineTo(...p[j]); } mask.stroke(); mask.beginPath(); for (const i of [0, 1, 5, 9, 13, 17]) mask.lineTo(...p[i]); mask.closePath(); mask.fill(); mask.lineWidth = palm * .42; mask.stroke();
+    mask.lineWidth = palm * .60; mask.beginPath(); mask.moveTo(...p[0]); mask.lineTo(p[0][0] + (p[0][0] - p[9][0]) * 1.7, p[0][1] + (p[0][1] - p[9][1]) * 1.7); mask.stroke(); }
+  gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, maskT); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, maskC);
+}
+function drawBurst(b, u) {
+  const a = T - b.t; if (a < 0) return; const c = toEye([b.x, b.y]); if (!c || Math.abs(c[0]) > 1 + F[0] * b.size * 2.2 || Math.abs(c[1]) > 1 + F[1] * b.size * 2.6) return; // out of view
+  gl.uniform1f(u.uStep, b.step); gl.uniform4f(u.uC, b.x, b.y, b.spin, 1.15 * b.power); gl.uniform3f(u.uC1, ...b.c1); gl.uniform3f(u.uC2, ...b.c2); gl.uniform1f(u.uAge, a); gl.uniform1f(u.uLife, b.life); gl.uniform1f(u.uSize, b.size); gl.uniform1f(u.uType, b.type); gl.uniform1i(u.uTrail, b.trail); gl.drawArraysInstanced(gl.POINTS, 0, b.n, b.trail);
+}
+function draw() {
+  const lit = lights(); gl.disable(gl.DEPTH_TEST); gl.disable(gl.BLEND);
+  if (video && video.readyState >= 2) { gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, camT); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, video);
+    if (T > dayAt) { dayAt = T + .5; try { meter.drawImage(video, 0, 0, 12, 12); const d = meter.getImageData(0, 0, 12, 12).data; let n = 0; for (let i = 0; i < d.length; i += 4) n += d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11; const now = clamp((n / 144 / 255 - .16) / .34, 0, 1); day += (now - day) * .35; } catch (e) {} } }
+  handMask(); on(S.f, W, H); gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); let u;
+  if (puffs.length) { // smoke, seen only where a firework lights it
+    puffs.forEach((p, i) => { const a = T - p.t, k = a / p.life; let c = [0, 0, 0]; for (const l of lit.slice(0, 5)) { const d = Math.hypot(l[0] - p.x, l[1] - p.y), f = .10 * l[2] / (1 + d * d * 26); c = c.map((v, j) => v + l[3][j] * f); } PUFF.set([p.x, p.y, p.s * (1 + a * .16), p.r + a * .03, ...c, Math.min(1, a * 1.2) * (1 - k) * .8], i * 8); });
+    gl.useProgram(puff.p); setView(puff.u); use(puffT, 0, puff.u.uTex); gl.bindVertexArray(puffV.v); gl.bindBuffer(gl.ARRAY_BUFFER, puffV.b); gl.bufferData(gl.ARRAY_BUFFER, PUFF, gl.DYNAMIC_DRAW); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, puffs.length); }
+  u = spark.u; gl.useProgram(spark.p); setView(u); gl.bindVertexArray(sparkV.v); for (const b of bursts) drawBurst(b, u);
+  for (const r of rockets) { if (r.done && r.cut < r.dur && T - r.done > .10) continue; gl.uniform1f(u.uType, 8); gl.uniform4f(u.uC, 0, 0, 0, r.big ? 1.6 : 1.1); gl.uniform3f(u.uC1, .55, 1, .80); gl.uniform3f(u.uC2, .34, .20, 1); gl.uniform3f(u.uP0, r.x0, r.y0, r.dur); gl.uniform3f(u.uP1, r.x1, r.y1, r.seed); gl.uniform1f(u.uAge, T - r.t); gl.uniform1i(u.uTrail, 1); gl.uniform1f(u.uStep, 0); gl.drawArraysInstanced(gl.POINTS, 0, r.big ? 700 : 360, 1); }
+  if (auroras.length) { u = silk.u; gl.useProgram(silk.p); setView(u); gl.bindVertexArray(silkV.v); gl.uniform1f(u.uT, T); gl.uniform1i(u.uTrail, 13);
+    for (const r of auroras) if (r.pts.length > 1) { r.pts.forEach((p, i) => LINE.set(p, i * 3)); gl.uniform3fv(u.uP, LINE); gl.uniform1i(u.uN, r.pts.length); gl.uniform1f(u.uEnds, r.ends); gl.uniform1f(u.uSeed, r.seed); gl.uniform1f(u.uK, 1.15); gl.uniform1f(u.uGap, r.gap); gl.uniform3f(u.uC1, ...r.c1); gl.uniform3f(u.uC2, ...r.c2); gl.drawArraysInstanced(gl.POINTS, 0, SILK, 13); } }
+  gl.disable(gl.BLEND); gl.useProgram(down.p); let a = S; for (const c of chain) { on(c.f, c.w, c.h); use(a.t, 0, down.u.uTex); gl.uniform2f(down.u.uPix, 1 / a.w, 1 / a.h); full(); a = c; }
+  gl.enable(gl.BLEND); gl.useProgram(upP.p); for (let i = chain.length - 1; i > 0; i--) { const s = chain[i], c = chain[i - 1]; on(c.f, c.w, c.h); use(s.t, 0, upP.u.uTex); gl.uniform2f(upP.u.uPix, .5 / s.w, .5 / s.h); full(); }
+  gl.disable(gl.BLEND); on(null, W, H); u = stage.u; gl.useProgram(stage.p); use(camT, 0, u.uCam); use(S.t, 1, u.uFire); use(chain[0].t, 2, u.uBloom); use(maskT, 3, u.uHand); gl.uniform2f(u.uFit, ...fit); gl.uniform1f(u.uT, T % 10); gl.uniform1f(u.uDay, day); gl.uniform1f(u.uOn, video && video.readyState >= 2 ? 1 : 0); gl.uniform1f(u.uAsp, asp); gl.uniform4fv(u.uL, Lp); gl.uniform3fv(u.uLc, Lc); full();
+  if (glows.length) { gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); gl.useProgram(dot.p); gl.uniform1f(dot.u.uAsp, asp); gl.uniform1f(dot.u.uH, H); gl.bindVertexArray(dotV.v); gl.bindBuffer(gl.ARRAY_BUFFER, dotV.b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(glows), gl.DYNAMIC_DRAW); gl.drawArrays(gl.POINTS, 0, glows.length / 8); gl.disable(gl.BLEND); }
+}
+// small lights on the real hand
+function handGlow() {
+  glows = []; const add = (c, dx, dy, r, col, k, sharp) => c && glows.push((c[0] * .5) * asp + dx, c[1] * .5 + .5 + dy, r, 0, col[0] * k, col[1] * k, col[2] * k, sharp ? 1 : 0), mean = (s, a, b) => [(s.scr[a][0] + s.scr[b][0]) / 2, (s.scr[a][1] + s.scr[b][1]) / 2];
+  const swirl = (c, n, k, wide, col, col2, power) => { for (let i = 0; i < n; i++) { const u = (i * .618 + T * (.7 + k)) % 1, r = (1 - u) * wide, b = i * 2.4 + T * 2.9 + u * 4; add(c, Math.cos(b) * r, Math.sin(b) * r, .008 + .004 * u, i % 3 ? col : col2, power * u, 1); } };
+  for (const s of slots) { if (!s.scr || T - s.seen > .25) continue; const palm = mean(s, 0, 9), tip = mean(s, 4, 12);
+    if (!clean) for (const i of [4, 8, 12, 16, 20]) add(s.scr[i], 0, 0, .016, [.60, 1, .82], .34, 1);
+    if (s.sense.ready) { add(tip, 0, 0, .08, [1, .55, .18], .6, 0); for (let i = 0; i < 9; i++) { const r = Math.random(), b = Math.random() * 6.28; add(tip, Math.cos(b) * r * .028, Math.sin(b) * r * .028, .008, [1, .75, .4], 1.6 * (1 - r), 1); } }
+    const f = T - s.flash; if (f < .35) add(tip, 0, 0, .20, [1, .8, .5], 2.2 * (1 - f / .35) ** 2, 0);
+    if (s.sense.charging) { s.charge = clamp((T - s.t0) / 2.2, 0, 1); const k = s.charge; add(palm, 0, 0, .14 + .16 * k, [1, .42, .14], .30 + .45 * k, 0); add(palm, 0, 0, .022 + .03 * k, [1, .78, .46], .9 + k, 1); swirl(palm, 40, k, .07 + .10 * k, [1, .72, .42], [1, .55, .75], 1.2); }
+    const w = s.wave; if (w && w.k > .10) { const k = w.k; add(palm, 0, 0, .06 + .08 * k, [.25, 1, .66], .10 + .55 * k * k, 0); swirl(palm, 10 + 30 * k, k, .05 + .07 * k, [.45, 1, .78], [.72, .45, 1], .4 + 1.1 * k);
+      if (w.turns) { const way = w.way, step = Math.max(1, way.length / 60); for (let i = 0; i < way.length; i += step) add(toEye(way[i | 0]), 0, 0, .0075, [.40, 1, .74], (.12 + .75 * k * k) * (.6 + .4 * Math.sin(i * 1.7 + T * 9)), 1); } } }
+  for (const p of pens.values()) { const c = toEye(p.tip); add(c, 0, 0, .085, [.35, 1, .70], .7, 0); for (let i = 0; i < 12; i++) { const r = Math.random() ** .7, b = Math.random() * 6.28; add(c, Math.cos(b) * r * .028, Math.sin(b) * r * .028, .007, [.70, 1, .86], 1.8 * (1 - r), 1); } }
+  if (hold && T - hold.t > .5) { hold.k = clamp((T - hold.t - .5) / 2.2, 0, 1); add(hold.c, 0, 0, .16 + .18 * hold.k, [1, .45, .16], .35 + .45 * hold.k, 0); swirl(hold.c, 42, hold.k, .09 + .10 * hold.k, [1, .72, .42], [1, .55, .75], 1.3); }
+}
+
+/* ---------- opening the camera, the sensors and the hand tracker ---------- */
+const CDN = 'https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/';
+const script = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.crossOrigin = 'anonymous'; s.onload = ok; s.onerror = () => no(new Error('load')); document.head.append(s); });
+let on_ = false, tracker = null, results = null, busy = false, lastFrame = -1, cost = 20, plain = false, clean = false;
+async function start() {
+  const go = $('go'), again = t => { go.disabled = false; go.textContent = 'Try again'; note.textContent = t; }; go.disabled = true; note.textContent = ''; audio();
+  const turn = window.DeviceOrientationEvent && DeviceOrientationEvent.requestPermission ? DeviceOrientationEvent.requestPermission().catch(() => 'denied') : Promise.resolve('granted'); // must be asked first, straight from the tap
+  go.textContent = 'Opening camera'; const motion = await turn;
+  if (!navigator.mediaDevices) return again('The camera needs a secure address. Open this page from a link that starts with https.');
+  let stream; try { stream = await navigator.mediaDevices.getUserMedia({video: {facingMode: {ideal: 'environment'}, width: {ideal: 1280}, height: {ideal: 720}, frameRate: {ideal: 30}}}); }
+  catch (e) { return again(e && e.name === 'NotFoundError' ? 'No camera was found on this device.' : 'The camera did not open. Allow camera access for this page, then try again.'); }
+  if ($('ears').checked) try { listen(await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: false, autoGainControl: false}})); } catch (e) { ear = null; }
+  video = document.createElement('video'); video.muted = true; video.playsInline = true; video.setAttribute('playsinline', ''); video.srcObject = stream; try { await video.play(); } catch (e) { stream.getTracks().forEach(t => t.stop()); video = null; return again('The camera picture did not start. Try again.'); }
+  camAsp = video.videoWidth / video.videoHeight || .75; begin(); say(motion === 'denied' ? 'Motion access is off, so the fireworks move with the phone. Tap the screen to launch.' : 'Loading hand tracking. You can already tap the screen.', 9000);
+  try {
+    await script(CDN + 'hands.js'); tracker = new window.Hands({locateFile: f => CDN + f}); tracker.setOptions({maxNumHands: 2, modelComplexity: 1, minDetectionConfidence: .6, minTrackingConfidence: .5});
+    tracker.onResults(r => { results = (r.multiHandLandmarks || []).map(h => h.map(q => [q.x, q.y, q.z])); }); await tracker.send({image: video}); if (motion !== 'denied') say('Reach one hand in front of the camera, then snap', 7000);
+  } catch (e) { console.error(e); tracker = null; say('Hand tracking did not load. Tapping the screen still works.', 8000); return; }
+  const track = async () => { if (busy || !tracker || video.readyState < 2 || video.currentTime === lastFrame || document.hidden) return; busy = true; lastFrame = video.currentTime; const at = performance.now(); camAsp = video.videoWidth / video.videoHeight || camAsp;
+    try { await tracker.send({image: video}); if (results) onHands(results, at); cost += (performance.now() - at - cost) * .06; if (cost > 70 && !plain) { plain = true; tracker.setOptions({modelComplexity: 0}); } } catch (e) { console.error(e); } busy = false; };
+  if (video.requestVideoFrameCallback) { const f = () => { track(); video.requestVideoFrameCallback(f); }; video.requestVideoFrameCallback(f); } else setInterval(track, 24);
+}
+function begin() { on_ = true; $('start').hidden = true; $('guide').classList.remove('off'); $('tools').classList.remove('off'); bursts = []; rockets = []; puffs = []; auroras = []; pens.clear(); north = null; if (navigator.wakeLock) navigator.wakeLock.request('screen').catch(() => {}); setTimeout(() => { sight(0); launch(look[0], look[1] - .3); }, 700); }
+
+/* ---------- touch: tap to launch, hold for a big one, slide to paint, two fingers for the buttons ---------- */
+let hold = null, tipTimer; const fingers = new Set();
+const clipOf = e => [(e.clientX / innerWidth - .5) * 2, (.5 - e.clientY / innerHeight) * 2];
+cv.addEventListener('pointerdown', e => { if (!on_) return; audio(); fingers.add(e.pointerId); if (fingers.size > 1) { hold = null; finish('mouse'); if (clean) tidy(false); return; } const c = clipOf(e), p = toSheet(c); hold = {c, x: p[0], y: p[1], x0: p[0], y0: p[1], t: T, k: 0, way: [p]}; });
+addEventListener('pointermove', e => { if (!on_ || !fingers.has(e.pointerId)) return; const c = clipOf(e), p = toSheet(c); if (pens.has('mouse')) { guide('mouse', ...p); return; } if (!hold) return; hold.c = c; hold.x = p[0]; hold.y = p[1]; hold.way.push(p); const dx = Math.abs(p[0] - hold.x0); if (T - hold.t < .5 && dx > .07 && dx > Math.abs(p[1] - hold.y0) * 1.2) { paint('mouse', hold.way); hold = null; } });
+const lift = e => { fingers.delete(e.pointerId); finish('mouse'); if (!hold) return; const h = hold; hold = null; if (e.type === 'pointercancel') return; if (T - h.t > .5) { launch(h.x, h.y, {big: Math.max(.12, h.k), dur: .85}); hit('fist'); } else { launch(h.x, h.y - .22, {top: clamp(h.y, -.5, 1.35), dur: .8}); hit('snap'); } };
+addEventListener('pointerup', lift); addEventListener('pointercancel', lift); addEventListener('contextmenu', e => e.preventDefault());
+function hit(k) { const e = $('g-' + k); e.classList.add('hit'); clearTimeout(e.t); e.t = setTimeout(() => e.classList.remove('hit'), 260); }
+function say(t, ms) { if (clean) return; const e = $('tip'); clearTimeout(tipTimer); e.textContent = t; e.classList.remove('off'); tipTimer = setTimeout(() => e.classList.add('off'), ms); }
+function tidy(v) { if (v) { say('Touch with two fingers to bring the buttons back', 2200); setTimeout(() => { clean = true; $('tip').classList.add('off'); }, 2200); } else clean = false; for (const i of ['guide', 'tools']) $(i).classList.toggle('off', v); }
+$('go').onclick = start; $('clean').onclick = () => tidy(true);
+$('mute').onclick = () => { muted = !muted; if (master) master.gain.setTargetAtTime(muted ? 0 : .8, ac.currentTime, .05); $('mute').textContent = muted ? 'Sound off' : 'Sound on'; $('mute').setAttribute('aria-pressed', muted); };
+
+/* ---------- frame ---------- */
+let nextAuto = .5;
+function step(dt) {
+  T += dt; sight(dt); if (!on_ && T > nextAuto) { launch(look[0] + (Math.random() - .5) * .5, look[1] - .5, {top: look[1] + .10 + .28 * Math.random(), dur: 1.4}); nextAuto = T + 1.6 + 1.6 * Math.random(); } // a quiet show behind the start page
+  movePens(dt); for (const r of rockets) if (!r.done && T - r.t >= r.dur) pop(r); rockets = rockets.filter(r => !r.done || T - r.done < .8); bursts = bursts.filter(b => T - b.t < b.life * 1.15 + .4);
+  for (const p of puffs) { p.x += p.vx * dt; p.y += p.vy * dt; } puffs = puffs.filter(p => T - p.t < p.life); handGlow(); draw();
+}
+let last = 0, slow = 0, frames = 0;
+function loop(ms) { const gap = ms - last, dt = clamp(gap / 1000, 0, .05); last = ms; if (++frames > 60 && !document.hidden) { slow = gap > 30 && gap < 400 ? slow + 1 : Math.max(0, slow - 1); if (slow > 50 && quality > .5) { quality *= .8; slow = 0; resize(); } } hearSnap(performance.now()); step(dt); requestAnimationFrame(loop); }
+cv.stage = {step, launch, burst, giant, paint, guide, finish, onHands, slots, tidy, toSheet, toEye, begin, get look() { return look; }, set still(v) { still = v; }, get day() { return day; }, get rockets() { return rockets; }, get bursts() { return bursts; }, get auroras() { return auroras; }, clear() { auroras = []; pens.clear(); bursts = []; rockets = []; puffs = []; nextAuto = 1e9; }};
+requestAnimationFrame(loop);
+
+}
+}
+
+</script>
+</body>
+</html>
